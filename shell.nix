@@ -8,6 +8,7 @@ pkgs.mkShell {
 
   buildInputs = with pkgs; [
     bun
+    lazydocker
   ];
 
   shellHook = ''
