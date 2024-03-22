@@ -2,7 +2,6 @@ type WithChildren = {
   children: JSX.Element[] | JSX.Element | String
 }
 
-
 const GlobalHeader = () => (
   <header class="flex p-4 bg-gray-50">
     <section class="flex-none">
@@ -21,7 +20,7 @@ const GlobalFooter = () => (
   </footer>
 );
 
-const Root = ({ children }: WithChildren) => {
+export const Root = ({ children }: WithChildren) => {
   return (
     <html lang='en'>
       <head>
@@ -41,12 +40,3 @@ const Root = ({ children }: WithChildren) => {
   );
 }
 
-export const indexPage = () => {
-  return (
-    <Root>
-      <h1>
-        Hello world!
-      </h1>
-    </Root>
-  );
-}
